@@ -1,0 +1,12 @@
+{
+  "id": {
+    "address": "deep_dive",
+    "name": "learn"
+  },
+  "doc": null,
+  "immediate_dependencies": [],
+  "attributes": [],
+  "functions": {},
+  "structs": {},
+  "enums": {}
+}

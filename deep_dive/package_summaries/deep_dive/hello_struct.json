@@ -1,0 +1,12 @@
+{
+  "id": {
+    "address": "deep_dive",
+    "name": "hello_struct"
+  },
+  "doc": null,
+  "immediate_dependencies": [],
+  "attributes": [],
+  "functions": {},
+  "structs": {},
+  "enums": {}
+}

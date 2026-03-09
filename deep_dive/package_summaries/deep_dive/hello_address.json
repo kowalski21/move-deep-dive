@@ -1,0 +1,33 @@
+{
+  "id": {
+    "address": "deep_dive",
+    "name": "hello_address"
+  },
+  "doc": null,
+  "immediate_dependencies": [
+    {
+      "address": "std",
+      "name": "string"
+    },
+    {
+      "address": "sui",
+      "name": "address"
+    }
+  ],
+  "attributes": [],
+  "functions": {
+    "main": {
+      "source_index": 0,
+      "index": 0,
+      "doc": null,
+      "attributes": [],
+      "visibility": "Public",
+      "entry": false,
+      "type_parameters": [],
+      "parameters": [],
+      "return_": []
+    }
+  },
+  "structs": {},
+  "enums": {}
+}

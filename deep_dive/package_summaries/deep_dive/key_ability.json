@@ -1,0 +1,96 @@
+{
+  "id": {
+    "address": "deep_dive",
+    "name": "key_ability"
+  },
+  "doc": null,
+  "immediate_dependencies": [
+    {
+      "address": "sui",
+      "name": "object"
+    }
+  ],
+  "attributes": [],
+  "functions": {},
+  "structs": {
+    "TicketResource": {
+      "index": 0,
+      "doc": null,
+      "attributes": [],
+      "abilities": [
+        "Store"
+      ],
+      "type_parameters": [],
+      "fields": {
+        "positional_fields": false,
+        "fields": {
+          "drinks": {
+            "index": 0,
+            "doc": null,
+            "type_": "u8"
+          },
+          "food": {
+            "index": 1,
+            "doc": null,
+            "type_": "u8"
+          }
+        }
+      }
+    },
+    "Ticket": {
+      "index": 1,
+      "doc": null,
+      "attributes": [],
+      "abilities": [
+        "Key"
+      ],
+      "type_parameters": [],
+      "fields": {
+        "positional_fields": false,
+        "fields": {
+          "id": {
+            "index": 0,
+            "doc": null,
+            "type_": {
+              "Datatype": {
+                "module": {
+                  "address": "sui",
+                  "name": "object"
+                },
+                "name": "UID",
+                "type_arguments": []
+              }
+            }
+          },
+          "username": {
+            "index": 1,
+            "doc": null,
+            "type_": {
+              "vector": "u8"
+            }
+          },
+          "is_expired": {
+            "index": 2,
+            "doc": null,
+            "type_": "bool"
+          },
+          "ticket_resource": {
+            "index": 3,
+            "doc": null,
+            "type_": {
+              "Datatype": {
+                "module": {
+                  "address": "deep_dive",
+                  "name": "key_ability"
+                },
+                "name": "TicketResource",
+                "type_arguments": []
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "enums": {}
+}
